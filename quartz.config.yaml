@@ -4,7 +4,7 @@ configuration:
   pageTitle: ZAVIER 的學習筆記
   locale: zh-TW
   # 改成你的 GitHub 帳號與倉庫名稱：<帳號>.github.io/<倉庫名>
-  baseUrl: milktea0075.github.io/my-blog
+  baseUrl: milktea0075.github.io
   analytics: null
 plugins:
   # 用 GitHub 預設網址，不需要 CNAME 檔（有的話「從分支部署」會被當成自訂網域）
