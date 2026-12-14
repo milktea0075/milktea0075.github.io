@@ -1,6 +1,7 @@
 # ---- 不公開的資料夾：只留在自己電腦 ----
-raw/
-wiki/
+# raw、wiki 放在 Google 雲端硬碟，用捷徑（junction）連進來，所以不加斜線
+/raw
+/wiki
 
 # ---- Obsidian 個人設定與系統檔 ----
 .obsidian/
