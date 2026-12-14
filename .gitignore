@@ -3,6 +3,25 @@
 /raw
 /wiki
 
+# ---- 草稿與日記：不要放進公開倉庫 ----
+/drafts
+/草稿
+/journal
+/日記
+
+# ---- 金鑰與帳密檔 ----
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*secret*
+*credential*
+*token*
+
 # ---- Obsidian 個人設定與系統檔 ----
 .obsidian/
 .trash/
