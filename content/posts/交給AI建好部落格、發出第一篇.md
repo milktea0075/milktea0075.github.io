@@ -4,7 +4,7 @@ date: 2026-12-14
 tags:
   - devops
   - git
-  - ai-agent
+  - agent
 draft: false
 ---
 
