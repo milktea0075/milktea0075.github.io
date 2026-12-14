@@ -1,8 +1,12 @@
-# 每次 push 到 main，GitHub 就自動用 Quartz 把 content/ 轉成網頁，發佈到 GitHub Pages
+# 流水線三站：build（做出網站）→ test（檢查文章）→ deploy（上架 GitHub Pages）
+# push 到 main：三站都跑，前一站沒過，後面就不跑，網站停在上一版。
+# 開 PR：只跑 build 和 test，結果顯示在 PR 頁面，不會上架。
 name: Deploy Quartz site to GitHub Pages
 
 on:
   push:
+    branches: [main]
+  pull_request:
     branches: [main]
   workflow_dispatch:
 
@@ -12,7 +16,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: pages-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -24,8 +28,22 @@ jobs:
           fetch-depth: 0 # 抓完整歷史，文章的建立/修改日期才正確
       - uses: quartz-community/action@v1
 
-  deploy:
+  test:
     needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: 安裝檢查用的套件
+        run: pip install pyyaml
+      - name: 檢查每篇文章都有 title 和 date
+        run: python .github/scripts/check_content.py
+
+  deploy:
+    needs: test
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
