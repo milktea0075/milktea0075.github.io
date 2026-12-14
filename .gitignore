@@ -1,0 +1,13 @@
+# ---- 不公開的資料夾：只留在自己電腦 ----
+raw/
+wiki/
+
+# ---- Obsidian 個人設定與系統檔 ----
+.obsidian/
+.trash/
+.DS_Store
+Thumbs.db
+
+# ---- 本機預覽產生的檔案 ----
+public/
+node_modules/
