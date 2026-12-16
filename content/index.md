@@ -6,13 +6,13 @@ title: ZAVIER 的學習筆記
 
 ## 建議閱讀順序
 
-| 順序 | 系列 | 內容 |
-|---|---|---|
-| 1 | [[01-start/index\|從這裡開始]] | [[01-start/01-why-learning-blog\|為什麼要寫學習部落格]] |
-| 2 | [[02-course/index\|課程主線：網工班 DevOps]] | [[02-course/01-devops-course-reflection\|第一章　課程心得]]、[[02-course/02-ai-build-blog\|第二章　交給 AI 建好部落格]] |
-| 3 | [[03-handson/index\|手打課：Git 與 CI/CD]] | [[03-handson/01-git-three-areas-and-revert\|1-1、1-2]] → [[03-handson/02-git-remote-push-pull\|2-1]] → [[03-handson/03-github-actions-deploy\|3-1]] |
+左邊目錄的編號就是閱讀順序：先讀 1，再讀 2、3；每個系列裡從 01 開始。
 
-左邊的目錄也是照這個順序排的。
+| 系列 | 文章 |
+|---|---|
+| [[01-start/index\|1. 從這裡開始]] | [[01-start/01-why-learning-blog\|01 為什麼要寫學習部落格]] |
+| [[02-course/index\|2. 課程主線：網工班 DevOps]] | [[02-course/01-devops-course-reflection\|01 課程心得（第一章）]]<br>[[02-course/02-ai-build-blog\|02 交給 AI 建好部落格（第二章）]] |
+| [[03-handson/index\|3. 手打課：Git 與 CI/CD]] | [[03-handson/01-git-three-areas-and-revert\|01 Git 三個區域與 revert]]（1-1、1-2）<br>[[03-handson/02-git-remote-push-pull\|02 推上 GitHub]]（2-1）<br>[[03-handson/03-github-actions-deploy\|03 Actions 自動部署]]（3-1） |
 
 ## 里程碑
 

@@ -1,5 +1,5 @@
 ---
-title: 網工班 DevOps 課程心得
+title: 01 課程心得（第一章）
 date: 2026-12-14
 tags:
   - devops

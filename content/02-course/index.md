@@ -1,5 +1,5 @@
 ---
-title: 課程主線：網工班 DevOps
+title: 2. 課程主線：網工班 DevOps
 date: 2026-12-14
 tags:
   - devops

@@ -1,5 +1,5 @@
 ---
-title: 交給 AI：建好部落格、發出第一篇
+title: 02 交給 AI 建好部落格（第二章）
 date: 2026-12-14
 tags:
   - devops

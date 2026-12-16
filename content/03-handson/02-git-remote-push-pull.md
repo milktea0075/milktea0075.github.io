@@ -1,5 +1,5 @@
 ---
-title: 2-1　推上 GitHub：remote、push、fetch 和 pull
+title: 02 推上 GitHub
 date: 2026-12-16
 tags:
   - git
@@ -7,6 +7,8 @@ tags:
   - 學習筆記
 draft: false
 ---
+
+> 對應影片：手打課 2-1（動作 29～35）
 
 上一篇 [[03-handson/01-git-three-areas-and-revert|1-1、1-2　Git 三個區域、diff 和 revert]] 的紀錄都還只在我自己的電腦。這一節把它們送上 GitHub，讓雲端也有一份，在別的地方也能改。
 

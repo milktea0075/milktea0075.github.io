@@ -1,5 +1,5 @@
 ---
-title: 3-1　GitHub Actions 自動部署
+title: 03 Actions 自動部署
 date: 2026-12-16
 tags:
   - github-actions
@@ -7,6 +7,8 @@ tags:
   - 學習筆記
 draft: false
 ---
+
+> 對應影片：手打課 3-1（動作 36～43）
 
 上一篇 [[03-handson/02-git-remote-push-pull|2-1　推上 GitHub]] 只是把紀錄放上雲端，網站還沒有。這一節讓 GitHub 在每次 push 之後，自動把網站做好、放上線。這就是 CI/CD 裡的 CD（持續部署）。
 

@@ -1,0 +1,20 @@
+@use "./variables.scss" as *;
+
+// 左側目錄：拿掉子層左邊的直線，長標題不換行，太長就用 … 收尾
+.explorer-content .folder-outer > ul {
+  border-left: none;
+  margin-left: 0;
+  padding-left: 1.4rem;
+}
+
+.explorer-content ul li > a,
+.explorer-content .folder-container .folder-title {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.explorer-content ul li {
+  line-height: 1.9;
+}
