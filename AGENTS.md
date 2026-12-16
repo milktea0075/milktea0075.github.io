@@ -16,7 +16,8 @@
 
 ## 檔名規則
 
-- 文章：`content/posts/主題名稱.md`，用中文或英文都可以，不要有空格以外的特殊符號（`/ \ : * ? " < > |`）。
+- 文章：放進所屬系列資料夾，檔名用「兩位數順序-英文主題.md」，例如 `content/03-handson/08-team-repo-pr.md`（數字決定側欄順序，英文檔名讓網址不含全形標點）。新草稿先放 `content/inbox/`（`draft: true` 不會上網），發文時再搬進系列。
+- 系列：`01-start/`（從這裡開始）、`02-course/`（課程主線）、`03-handson/`（手打課），每個資料夾的 `index.md` 是系列頁，title 前面加系列編號；文章 title 前面加 `01`、`02` 這類閱讀順序。
 - 圖片：`content/attachments/文章主題-說明.png`。
 - wiki 概念頁：`wiki/概念名稱.md`，例如 `wiki/git-revert.md`。一個概念只會有一頁。
 
