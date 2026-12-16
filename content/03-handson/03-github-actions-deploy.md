@@ -69,3 +69,5 @@ git push
 1. 流程檔放在 `.github/workflow/deploy.yml`（少一個 s）會怎樣？（GitHub 找不到，永遠不會跑）
 2. build 失敗時，deploy 會跑嗎？網站會怎樣？（不會；網站停在上一個成功的版本）
 3. 為什麼推流程檔需要額外的 workflow 權限？（流程檔能在 GitHub 上執行指令，權限比一般檔案大）
+
+下一篇：[[03-handson/04-read-actions-logs|04 看懂 Actions 紅叉]]
