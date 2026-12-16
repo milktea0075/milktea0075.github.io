@@ -12,7 +12,7 @@ title: ZAVIER 的學習筆記
 |---|---|
 | [[01-start/index\|1. 從這裡開始]] | [[01-start/01-why-learning-blog\|01 為什麼要寫學習部落格]] |
 | [[02-course/index\|2. 課程主線：網工班 DevOps]] | [[02-course/01-devops-course-reflection\|01 課程心得（第一章）]]<br>[[02-course/02-ai-build-blog\|02 交給 AI 建好部落格（第二章）]] |
-| [[03-handson/index\|3. 手打課：Git 與 CI/CD]] | [[03-handson/01-git-three-areas-and-revert\|01 Git 三個區域與 revert]]（1-1、1-2）<br>[[03-handson/02-git-remote-push-pull\|02 推上 GitHub]]（2-1）<br>[[03-handson/03-github-actions-deploy\|03 Actions 自動部署]]（3-1）<br>[[03-handson/04-read-actions-logs\|04 看懂 Actions 紅叉]]（3-2）<br>[[03-handson/05-add-test-stage\|05 加上 test 站]]（4-1）<br>[[03-handson/06-branch-and-pr\|06 用 branch 和 PR 改文章]]（5-1）<br>[[03-handson/07-leaked-file-recovery\|07 推錯敏感檔的補救]]（5-2） |
+| [[03-handson/index\|3. 手打課：Git 與 CI/CD]] | [[03-handson/01-git-three-areas-and-revert\|01 Git 三個區域與 revert]]（1-1、1-2）<br>[[03-handson/02-git-remote-push-pull\|02 推上 GitHub]]（2-1）<br>[[03-handson/03-github-actions-deploy\|03 Actions 自動部署]]（3-1）<br>[[03-handson/04-read-actions-logs\|04 看懂 Actions 紅叉]]（3-2）<br>[[03-handson/05-add-test-stage\|05 加上 test 站]]（4-1）<br>[[03-handson/06-branch-and-pr\|06 用 branch 和 PR 改文章]]（5-1）<br>[[03-handson/07-leaked-file-recovery\|07 推錯敏感檔的補救]]（5-2）<br>[[03-handson/08-team-repo-pr\|08 小組共用倉庫：各開 branch 發 PR]]（6-1） |
 
 ## 里程碑
 
@@ -25,8 +25,8 @@ title: ZAVIER 的學習筆記
 | 2026-12-16 | 手打課 3-1：練習部落格接上 GitHub Actions，自動上線 |
 | 2026-12-16 | 手打課 3-2、4-1：看懂 Actions 紅叉，加上 test 站擋下不合格的文章 |
 | 2026-12-16 | 手打課 5-1、5-2：第一次用 branch 和 PR 改文章，演練推錯敏感檔的補救 |
+| 2026-12-16 | 手打課 6-1：當組長開小組名錄倉庫，加組員當協作者，用自己的 branch 發 PR |
 
 ## 接下來
 
-- 手打課 6-1：在小組共用倉庫各自開 branch、提交 PR
 - 手打課 6-2：審查組員的 PR，解決合併衝突
