@@ -67,4 +67,4 @@ PR 是「請求把 add-zavier 合進 main」，開了之後 main 還沒變，要
 
 ---
 
-下一步是 6-2：互相審查 PR，等組員的先合併後，我的 PR 會出現衝突，要自己解掉。
+下一篇：[[03-handson/09-review-and-merge-conflict|09 互相審查 PR 與合併衝突]]。

@@ -18,3 +18,4 @@ tags:
 6. [[03-handson/06-branch-and-pr|06 用 branch 和 PR 改文章]]（5-1）：正式版保持乾淨
 7. [[03-handson/07-leaked-file-recovery|07 推錯敏感檔的補救]]（5-2）：先作廢，再刪檔
 8. [[03-handson/08-team-repo-pr|08 小組共用倉庫：各開 branch 發 PR]]（6-1）：兩個人改同一個倉庫
+9. [[03-handson/09-review-and-merge-conflict|09 互相審查 PR 與合併衝突]]（6-2）：撞在一起時怎麼合
