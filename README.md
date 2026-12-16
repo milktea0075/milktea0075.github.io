@@ -20,15 +20,20 @@
 
 ## 這個網站怎麼運作
 
-```mermaid
-flowchart LR
-  A[Obsidian<br>在本機寫稿] -->|git push| B[GitHub<br>milktea0075.github.io]
-  B --> C1
-  subgraph P[GitHub Actions 流水線]
-    direction LR
-    C1[build<br>Quartz 做成網頁] --> C2[test<br>檢查標題和日期] --> C3[deploy<br>上架]
-  end
-  C3 --> D[GitHub Pages<br>公開網站]
+```text
+Obsidian 在本機寫稿
+   │  git push
+   ▼
+GitHub 倉庫
+   │  自動觸發
+   ▼
+GitHub Actions 流水線
+   ├─ 1. build   用 Quartz 把 Markdown 做成網頁
+   ├─ 2. test    檢查每篇都有標題和日期，沒過就停
+   └─ 3. deploy  上架
+   │
+   ▼
+GitHub Pages 公開網站
 ```
 
 - **只公開該公開的**：素材（raw）和概念卡（wiki）只留在自己電腦，用 `.gitignore` 擋住，不會進倉庫。
