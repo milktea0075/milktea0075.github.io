@@ -12,7 +12,7 @@ draft: false
 
 ## 一、流程檔：寫給 GitHub 的工作說明書
 
-GitHub Actions 只會去一個固定位置找說明書：`.github/workflows/` 底下的 `.yml` 檔。Quartz 官方文件已經寫好一份，複製過來改三個地方：
+GitHub Actions 只會去一個固定位置找說明書：`.github/workflows/` 底下的 `.yml` 檔。Quartz 官方文件已經寫好一份，複製過來改兩處（共三行）：
 
 1. 觸發的分支 `v5` 改成 `main`：我的主線叫 main，寫錯就永遠不會觸發。
 2. 兩行 `npx quartz ...` 改成 `node quartz/bootstrap-cli.mjs ...`：在 Windows 存檔時，quartz 這個啟動檔會失去「可以執行」的標記，第二次推送起就會 Permission denied。直接用 node 跑同一個檔就沒這問題。
