@@ -1,4 +1,4 @@
-# ZAVIER 的學習筆記：使用說明
+# 使用說明（自己和 AI 看的）
 
 網站：https://milktea0075.github.io
 
@@ -8,7 +8,7 @@
 
 | 資料夾 | 內容 | 公開嗎 |
 |---|---|---|
-| `content/` | 部落格文章（`posts/`）和圖片（`attachments/`） | 公開 |
+| `content/` | 部落格文章（`01-start/`、`02-course/`、`03-handson/` 三個系列）和圖片（`attachments/`） | 公開 |
 | `raw/` | 原始素材，連到 Google 雲端硬碟 | 不公開 |
 | `wiki/` | AI 整理的概念頁，連到 Google 雲端硬碟 | 不公開 |
 | `templates/` | Obsidian 文章模板 | 不會變成網頁 |
@@ -26,7 +26,7 @@
 
 ## 寫一篇文章
 
-1. 在 Obsidian 新增筆記（會放進 `content/posts`），插入範本「文章模板」。
+1. 在 Obsidian 新增筆記（會放進 `content/inbox`），插入範本「文章模板」。
 2. 寫完後，請 AI agent「照 AGENTS.md 的發文流程幫我發文：檔名＿＿＿」。它會補標籤和連結、收進 wiki、檢查、commit，並給你報告。
 3. 看報告，沒問題回「OK」，它才 push。
 4. 自己發也可以：Obsidian 按 Ctrl+P →「Git: Commit-and-sync with specific message」，說明寫清楚這次改了什麼。
