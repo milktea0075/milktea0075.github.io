@@ -10,3 +10,13 @@ plugins:
   # 用 GitHub 預設網址，不需要 CNAME 檔（有的話「從分支部署」會被當成自訂網域）
   - source: "@quartz-community/cname"
     enabled: false
+  # 側欄目錄：資料夾在前，再照檔名排（檔名前面的 01-、02- 就是閱讀順序）
+  - source: "@quartz-community/explorer"
+    enabled: true
+    options:
+      sort:
+        - folder
+        - name
+    layout:
+      position: left
+      priority: 50

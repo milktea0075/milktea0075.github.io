@@ -131,4 +131,4 @@ Markdown 用 `#` 表示標題、`-` 表示清單，本質上就是純文字。�
 
 寫不下去的地方，就是還沒懂的地方。這份心得本身也是我部落格的第一篇文章，寫給三個月後的自己。
 
-延伸閱讀：[[git-three-areas-and-revert|手打課筆記：Git 三個區域、diff 和 revert]]（實際跟著打之後的 Git 筆記）
+延伸閱讀：[[03-handson/01-git-three-areas-and-revert|手打課 1-1、1-2：Git 三個區域、diff 和 revert]]（實際跟著打之後的 Git 筆記）
