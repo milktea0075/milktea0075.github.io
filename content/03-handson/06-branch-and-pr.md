@@ -52,10 +52,4 @@ git switch -c update-about
 
 在 [[02-course/01-devops-course-reflection|課程心得]] 裡我寫過「開分支 → PR → review → merge」的流程，那時只是背下來。這次自己走一遍，最大的收穫是理解 main 為什麼要保持乾淨：它就是正在線上跑的版本。這跟維運上「正式環境不直接改，先在測試環境改好、審過再上」是同一件事。
 
-## 自我檢查
-
-1. 切回 main 時〈關於我〉不見了，是被刪掉嗎？（沒有，它在另一條線上）
-2. GitHub 上合併後，電腦的 main 會自動更新嗎？（不會，要 pull）
-3. `git branch -d` 和 `-D` 差在哪？（-d 只刪已合併的；-D 強制）
-
 下一篇：[[03-handson/07-leaked-file-recovery|07 推錯敏感檔的補救]]

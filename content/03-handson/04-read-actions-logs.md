@@ -40,10 +40,4 @@ Actions 分頁 → 那一次 run → build → 紅叉的 Build Quartz → 紀錄
 
 ![[handson-3-2-actions-all.png]]
 
-## 自我檢查
-
-1. 推了一篇壞掉的文章，網站會變成壞的嗎？（不會，deploy 不跑）
-2. 錯誤說第 3 行，但我只改了第 2 行，為什麼？（引號沒關，下一行才被發現）
-3. 修好之後要去 GitHub 按重跑嗎？（不用，push 就會跑新的）
-
 下一篇：[[03-handson/05-add-test-stage|05 加上 test 站]]

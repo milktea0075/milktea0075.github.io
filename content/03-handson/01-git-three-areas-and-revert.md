@@ -88,12 +88,4 @@ Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 
 ![[handson-1-2-revert.png]]
 
-## 自我檢查
-
-寫給未來的自己，答不出來就回來重看：
-
-1. 改了一篇文章還沒 `git add` 就 `git commit`，修改會被存進去嗎？（不會，除非用 `-a`）
-2. 新建一個檔案後直接 `git commit -am`，它會被存進去嗎？（不會，新檔要先 `add`）
-3. `git revert` 之後，被撤回的那一筆還在 `git log` 裡嗎？（還在，revert 是多加一筆反向的紀錄）
-
-下一篇：[[03-handson/02-git-remote-push-pull|2-1　推上 GitHub：remote、push、fetch 和 pull]]
+下一篇：[[03-handson/02-git-remote-push-pull|02 推上 GitHub]]

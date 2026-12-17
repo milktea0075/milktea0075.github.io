@@ -59,12 +59,6 @@ PR 是「請求把 add-zavier 合進 main」，開了之後 main 還沒變，要
 
 ![[handson-6-1-files.png]]
 
-## 小問答
-
-1. 組員還沒接受邀請，他能 clone 嗎？能 push 嗎？（能 clone，不能 push）
-2. 開了 PR，main 上已經有我那一行了嗎？（還沒有，要 Merge 才有）
-3. 第一次推 branch 為什麼加 `-u`？（記住對應關係，之後直接 push、pull）
-
 ---
 
 下一篇：[[03-handson/09-review-and-merge-conflict|09 互相審查 PR 與合併衝突]]。

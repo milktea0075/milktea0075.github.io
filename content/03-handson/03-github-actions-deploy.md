@@ -64,10 +64,4 @@ git push
 
 這一節讓我真正看到 [[02-course/01-devops-course-reflection|課程心得]] 裡說的「印刷和上架」是怎麼發生的。以前要手動做的 build、上傳，現在只要 push，剩下都是流程檔照表操課。出問題時也知道去哪找：Actions 分頁 → 那一筆 run → 紅叉的那一站。
 
-## 自我檢查
-
-1. 流程檔放在 `.github/workflow/deploy.yml`（少一個 s）會怎樣？（GitHub 找不到，永遠不會跑）
-2. build 失敗時，deploy 會跑嗎？網站會怎樣？（不會；網站停在上一個成功的版本）
-3. 為什麼推流程檔需要額外的 workflow 權限？（流程檔能在 GitHub 上執行指令，權限比一般檔案大）
-
 下一篇：[[03-handson/04-read-actions-logs|04 看懂 Actions 紅叉]]

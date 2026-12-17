@@ -63,10 +63,4 @@ pull 完再看 `git log`，網頁上那一筆已經在我電腦裡了：
 
 以前我只知道 add、commit、push 三連發，這次才弄懂 push 和 pull 是兩個方向，而 fetch 是「先問再說」。我有兩台電腦輪流寫部落格，開工前先 `git pull` 這條規則，就是為了不讓兩邊的紀錄分岔。
 
-## 自我檢查
-
-1. GitHub 開倉庫時為什麼不能勾 README？（遠端會多一筆紀錄，跟本機的歷史對不上）
-2. 網頁上改了檔，電腦直接打 `git status` 會說什麼？（還是 up to date，因為沒先 fetch）
-3. fetch 和 pull 差在哪？（fetch 只看不動檔案；pull 是 fetch 再合併進來）
-
-下一篇：[[03-handson/03-github-actions-deploy|3-1　GitHub Actions 自動部署]]
+下一篇：[[03-handson/03-github-actions-deploy|03 Actions 自動部署]]
