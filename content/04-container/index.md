@@ -14,6 +14,7 @@ tags:
 2. [[04-container/02-logs-exec-volumes|02 看紀錄、進容器、把資料掛出來]]（2-1、2-2）
 3. [[04-container/03-dockerfile-and-slim|03 寫 Dockerfile，再把映像檔瘦身]]（3-1、3-2）
 4. [[04-container/04-registry-and-compose|04 推上映像倉庫，改用 compose 管理]]（4-1、4-2）
+5. [[04-container/05-web-service-and-checker|05 自己寫 Dockerfile，再讓兩個服務用名字找到對方]]（5-1～5-3）
 
 ## 這系列的練習環境
 

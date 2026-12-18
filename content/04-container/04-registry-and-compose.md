@@ -98,4 +98,4 @@ docker rmi nginx
 - compose 把 `-p`、`-v` 這些參數寫成一份好讀、可重複用的檔案
 - `up -d` 開、`down` 收；文章掛進去就能邊寫邊預覽
 
-上一篇：[[04-container/03-dockerfile-and-slim|03 寫 Dockerfile，再把映像檔瘦身]]　回到系列：[[04-container/index|4. 容器課]]
+上一篇：[[04-container/03-dockerfile-and-slim|03 寫 Dockerfile，再把映像檔瘦身]]　下一篇：[[04-container/05-web-service-and-checker|05 自己寫 Dockerfile，再讓兩個服務用名字找到對方]]
