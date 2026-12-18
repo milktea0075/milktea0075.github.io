@@ -136,4 +136,6 @@ docker compose -f compose.cxcxc.yaml down
 - 需要先建置的網站，用兩個 FROM 只把成品帶上線
 - 容器裡的 `localhost` 是容器自己；同一份編排檔的服務用**服務名字**互相找
 
+這裡自己寫的 checker 算是土法煉鋼的監控，正式的做法在 [[05-monitoring/index|5. 監控課]]。
+
 上一篇：[[04-container/04-registry-and-compose|04 推上映像倉庫，改用 compose 管理]]　回到系列：[[04-container/index|4. 容器課]]
