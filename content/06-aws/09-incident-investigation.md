@@ -20,7 +20,40 @@ draft: false
 4. **問 AWS assistant**：用中文描述症狀，它自己去查了執行個體、安全群組、NACL、路由和 CloudTrail，結論跟我查到的一樣，也給了修復步驟。
 5. **修復**：把 HTTP 80 規則加回去，網站馬上恢復，金絲雀下一次執行就通過了。
 
-![[aws-9-canary-recovered.jpg]]
+
+## 實作步驟
+
+**製造事故**
+
+1. EC2 →「安全群組」→ course-site-web →「編輯傳入規則」，把 HTTP 80 那條刪掉，儲存。入站規則只剩 SSH。
+
+![[aws-9-02-rule-removed.jpg]]
+
+**看監控有沒有發現**
+
+2. 瀏覽器重開網站，轉圈圈後逾時。
+3. 等下一次金絲雀執行（最多 5 分鐘），狀態變「失敗」，錯誤模式寫著 `ERR_CONNECTION_TIMED_OUT`；幾分鐘後信箱收到金絲雀的 ALARM 信。
+
+![[aws-9-06-canary-failed.jpg]]
+
+**查是誰改的**
+
+4. CloudTrail →「事件歷史記錄」，查詢屬性選「事件名稱」，輸入 `RevokeSecurityGroupIngress`。（剛改完可能要等幾分鐘才查得到。）
+5. 點進那筆事件，看「事件記錄」JSON：`requestParameters` 裡有被刪的 tcp 80、0.0.0.0/0，還有是誰、幾點、從哪裡改的。
+
+![[aws-9-05-event-json.jpg]]
+
+6. 也可以點頂端的 AWS assistant（星星圖示），用中文描述「網站從幾點開始連不上、金絲雀回報逾時，請查原因和 CloudTrail」。它會自己去查執行個體、安全群組、NACL、路由和 CloudTrail，然後給出結論。
+
+![[aws-9-07-assistant-cause.jpg]]
+
+**修好並確認**
+
+7. 回安全群組「編輯傳入規則」→「新增規則」，類型 HTTP、來源「任何位置 IPv4」，儲存。
+
+![[aws-9-09-readd-http.jpg]]
+
+8. 網站馬上打得開；等下一次金絲雀執行通過，警示回到「好」。
 
 ## 我學到的
 

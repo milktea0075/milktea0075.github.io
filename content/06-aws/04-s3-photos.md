@@ -11,6 +11,24 @@ draft: false
 
 網站要顯示課堂照片，照片放在 S3。我建了一個儲存桶、開了 `photos/aws-saa/` 資料夾，丟了兩張測試圖進去。
 
+## 實作步驟
+
+1. 搜尋列輸入 S3 → 「建立儲存貯體」，確認右上角區域是雪梨。
+2. 名稱用 `course-site-photos-` 加一串數字（桶名全世界唯一）。
+3. 「封鎖所有公開存取」保持勾選，不要動。
+
+![[aws-4-02-block-public.jpg]]
+
+4. 標籤加 `Project = course-site`，按建立。
+5. 進到桶子裡，建立資料夾 `photos/`，再在裡面建 `aws-saa/`。
+6. 在 `photos/aws-saa/` 按「上傳」，把兩張照片拖進去上傳。
+
+![[aws-4-08-uploaded.jpg]]
+
+7. 點其中一張照片，複製「物件 URL」貼到瀏覽器，會看到 `AccessDenied`。
+
+![[aws-4-09-accessdenied.jpg]]
+
 ## 我學到的
 
 - **儲存桶預設就是私有的**：「封鎖所有公開存取」保持開著。直接用物件網址打開照片會得到 `AccessDenied`，這正是想要的結果。
