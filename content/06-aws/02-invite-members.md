@@ -4,7 +4,7 @@ date: 2026-12-21
 tags:
   - aws
   - 權限
-draft: true
+draft: false
 ---
 
 > 對應影片：AWS 上雲實作 單元 2
