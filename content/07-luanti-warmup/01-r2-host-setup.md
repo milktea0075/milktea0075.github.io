@@ -5,7 +5,7 @@ tags:
   - aws
   - ec2
   - 維運
-draft: true
+draft: false
 ---
 
 > 暖身賽任務 T02～T05（另外順手完成 T01 開服）
