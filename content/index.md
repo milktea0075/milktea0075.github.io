@@ -6,7 +6,7 @@ title: ZAVIER 的學習筆記
 
 ## 建議閱讀順序
 
-左邊目錄的編號就是閱讀順序：先讀 1，再讀 2、3、4、5；每個系列裡從 01 開始。
+左邊目錄的編號就是閱讀順序：先讀 1，再讀 2、3、4、5、6；每個系列裡從 01 開始。
 
 | 系列 | 文章 |
 |---|---|
@@ -15,6 +15,7 @@ title: ZAVIER 的學習筆記
 | [[03-handson/index\|3. 手打課：Git 與 CI/CD]] | [[03-handson/01-git-three-areas-and-revert\|01 Git 三個區域與 revert]]（1-1、1-2）<br>[[03-handson/02-git-remote-push-pull\|02 推上 GitHub]]（2-1）<br>[[03-handson/03-github-actions-deploy\|03 Actions 自動部署]]（3-1）<br>[[03-handson/04-read-actions-logs\|04 看懂 Actions 紅叉]]（3-2）<br>[[03-handson/05-add-test-stage\|05 加上 test 站]]（4-1）<br>[[03-handson/06-branch-and-pr\|06 用 branch 和 PR 改文章]]（5-1）<br>[[03-handson/07-leaked-file-recovery\|07 推錯敏感檔的補救]]（5-2）<br>[[03-handson/08-team-repo-pr\|08 小組共用倉庫：各開 branch 發 PR]]（6-1）<br>[[03-handson/09-review-and-merge-conflict\|09 互相審查 PR 與合併衝突]]（6-2） |
 | [[04-container/index\|4. 容器課：從拉取到交付]] | [[04-container/01-images-and-containers\|01 映像檔與容器]]（1-1、1-2）<br>[[04-container/02-logs-exec-volumes\|02 看紀錄、進容器、掛載]]（2-1、2-2）<br>[[04-container/03-dockerfile-and-slim\|03 Dockerfile 與瘦身]]（3-1、3-2）<br>[[04-container/04-registry-and-compose\|04 映像倉庫與 compose]]（4-1、4-2）<br>[[04-container/05-web-service-and-checker\|05 自己寫 Dockerfile 與多服務 compose]]（5-1～5-3） |
 | [[05-monitoring/index\|5. 監控課：用 Prometheus 盯住網站]] | [[05-monitoring/01-nginx-status-and-exporter\|01 狀態頁和 exporter]]（1-1、1-2）<br>[[05-monitoring/02-prometheus-scrape-and-rate\|02 定時抓數字與 rate]]（2-1、2-2）<br>[[05-monitoring/03-alert-rules\|03 告警規則]]（3-1、3-2） |
+| [[06-aws/index\|6. AWS 上雲：把課程網站搬上雲]] | [[06-aws/01-project-and-budget\|01 建立專案與預算]]（單元 1） |
 
 ## 里程碑
 
@@ -32,6 +33,7 @@ title: ZAVIER 的學習筆記
 | 2026-12-17 | 容器課 1-1～4-2：把部落格做成自己的映像檔，從 958MB 瘦身到 105MB，推上映像倉庫，再用 compose 邊寫邊預覽 |
 | 2026-12-18 | 容器課單元五：從零寫出網站服務的 Dockerfile，加上自動健康檢查，學會容器之間用服務名字互找 |
 | 2026-12-18 | 監控課 1-1～3-2：替網站接上 exporter 和 Prometheus，用 rate 看出每秒請求數，寫出網站掛掉、流量暴增兩條告警 |
+| 2026-12-21 | AWS 上雲單元 1：替新事業部開 course-site 專案，設好每月 5 美元的預算提醒 |
 
 ## 接下來
 
