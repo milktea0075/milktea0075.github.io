@@ -4,7 +4,7 @@ date: 2026-12-24
 tags:
   - aws
   - cloudformation
-draft: true
+draft: false
 ---
 
 > 對應影片：CloudFormation 跟著打 單元 1～6
