@@ -5,7 +5,7 @@ tags:
   - aws
   - ec2
   - 維運
-draft: true
+draft: false
 ---
 
 > 暖身賽比賽日。前一篇：[[07-luanti-warmup/01-r2-host-setup|01 R2 主機工程師：開一台會自己上線的遊戲伺服器]]
