@@ -20,6 +20,10 @@ tags:
 8. [[06-aws/08-cloudwatch-agent-logs|08 CloudWatch Agent：把網站日誌送上雲端]]（單元 8）
 9. [[06-aws/09-incident-investigation|09 事故調查：網站突然連不上，是誰改了什麼]]（單元 9）
 
+延伸：把前面用滑鼠點出來的環境改寫成範本
+
+- [[06-aws/11-cloudformation|11 CloudFormation：把整套環境寫成一份檔案]]
+
 ## 跟前面系列的關係
 
 [[05-monitoring/index|監控課]]是自己架 Prometheus 盯網站；這個系列換成雲端內建的監控（CloudWatch），比較兩條路各自要顧什麼。[[04-container/index|容器課]]學的 Dockerfile，到第三章會再用一次，網站最後也是用容器跑在 EC2 上。
