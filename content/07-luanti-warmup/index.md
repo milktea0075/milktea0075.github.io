@@ -14,6 +14,7 @@ draft: false
 照順序讀：
 
 1. [[07-luanti-warmup/01-r2-host-setup|01 R2 主機工程師：開一台會自己上線的遊戲伺服器]]
+2. [[07-luanti-warmup/02-attack-defense|02 攻防紀錄：伺服器被打了 47 次，從手動救到自動恢復]]
 
 ## 跟前面系列的關係
 

@@ -16,7 +16,7 @@ title: ZAVIER 的學習筆記
 | [[04-container/index\|4. 容器課：從拉取到交付]] | [[04-container/01-images-and-containers\|01 映像檔與容器]]（1-1、1-2）<br>[[04-container/02-logs-exec-volumes\|02 看紀錄、進容器、掛載]]（2-1、2-2）<br>[[04-container/03-dockerfile-and-slim\|03 Dockerfile 與瘦身]]（3-1、3-2）<br>[[04-container/04-registry-and-compose\|04 映像倉庫與 compose]]（4-1、4-2）<br>[[04-container/05-web-service-and-checker\|05 自己寫 Dockerfile 與多服務 compose]]（5-1～5-3） |
 | [[05-monitoring/index\|5. 監控課：用 Prometheus 盯住網站]] | [[05-monitoring/01-nginx-status-and-exporter\|01 狀態頁和 exporter]]（1-1、1-2）<br>[[05-monitoring/02-prometheus-scrape-and-rate\|02 定時抓數字與 rate]]（2-1、2-2）<br>[[05-monitoring/03-alert-rules\|03 告警規則]]（3-1、3-2） |
 | [[06-aws/index\|6. AWS 上雲：把課程網站搬上雲]] | [[06-aws/01-project-and-budget\|01 建立專案與預算]]（單元 1） |
-| [[07-luanti-warmup/index\|7. 考前暖身賽：Luanti 遊戲伺服器維運]] | [[07-luanti-warmup/01-r2-host-setup\|01 R2 主機工程師：開一台會自己上線的遊戲伺服器]] |
+| [[07-luanti-warmup/index\|7. 考前暖身賽：Luanti 遊戲伺服器維運]] | [[07-luanti-warmup/01-r2-host-setup\|01 R2 主機工程師：開一台會自己上線的遊戲伺服器]]<br>[[07-luanti-warmup/02-attack-defense\|02 攻防紀錄：伺服器被打了 47 次，從手動救到自動恢復]] |
 
 ## 里程碑
 
@@ -36,6 +36,7 @@ title: ZAVIER 的學習筆記
 | 2026-12-18 | 監控課 1-1～3-2：替網站接上 exporter 和 Prometheus，用 rate 看出每秒請求數，寫出網站掛掉、流量暴增兩條告警 |
 | 2026-12-21 | AWS 上雲單元 1：替新事業部開 course-site 專案，設好每月 5 美元的預算提醒 |
 | 2026-12-21 | 考前暖身賽：當第四組 R2 主機工程師，把 Luanti 遊戲伺服器架上 EC2，演練停機重開自動恢復 |
+| 2026-12-24 | 暖身賽比賽日：兩波共 47 次授權攻擊，中途把主機改成自動恢復，停機恢復時間從 3 分 22 秒縮短到平均 38 秒 |
 
 ## 接下來
 
