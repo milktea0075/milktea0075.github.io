@@ -12,7 +12,7 @@ draft: false
 
 [[04-container/05-web-service-and-checker|上一篇]]已經會把部落格包成映像檔跑起來。能跑不代表能上線：映像檔裡有沒有已知漏洞、倉庫裡有沒有不小心放進去的金鑰、Dockerfile 寫得安不安全，都要先查過。這次用 Trivy 這個掃描工具，一層一層查、修、再查。
 
-操作是我請 AI 助理（Claude）在 GitHub Codespaces 裡代做的，每一步都有截圖。先看結果：
+全程在 GitHub Codespaces 裡做。先看結果：
 
 | 檢查哪一層 | 指令 | 修之前 | 修之後 |
 |---|---|---|---|
