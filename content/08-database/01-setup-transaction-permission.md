@@ -5,7 +5,7 @@ tags:
   - postgresql
   - docker
   - 資料庫
-draft: true
+draft: false
 ---
 
 > 對應影片：1-1～3-2（動作 01～18）

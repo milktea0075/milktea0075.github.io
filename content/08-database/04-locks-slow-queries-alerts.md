@@ -5,7 +5,7 @@ tags:
   - postgresql
   - prometheus
   - 監控
-draft: true
+draft: false
 ---
 
 > 對應影片：6-1～7-1（動作 39～52）

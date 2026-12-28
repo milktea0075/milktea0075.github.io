@@ -5,7 +5,7 @@ tags:
   - postgresql
   - 備份
   - 維運
-draft: true
+draft: false
 ---
 
 > 對應影片：5-1、5-2（動作 30～38）

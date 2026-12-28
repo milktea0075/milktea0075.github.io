@@ -5,7 +5,7 @@ tags:
   - postgresql
   - 索引
   - 效能
-draft: true
+draft: false
 ---
 
 > 對應影片：4-1、4-2（動作 19～29）

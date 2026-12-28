@@ -6,7 +6,7 @@ title: ZAVIER 的學習筆記
 
 ## 建議閱讀順序
 
-左邊目錄的編號就是閱讀順序：先讀 1，再讀 2、3、4、5、6、7；每個系列裡從 01 開始。
+左邊目錄的編號就是閱讀順序：先讀 1，再讀 2、3、4、5、6、7、8；每個系列裡從 01 開始。
 
 | 系列 | 文章 |
 |---|---|
@@ -17,6 +17,7 @@ title: ZAVIER 的學習筆記
 | [[05-monitoring/index\|5. 監控課：用 Prometheus 盯住網站]] | [[05-monitoring/01-nginx-status-and-exporter\|01 狀態頁和 exporter]]（1-1、1-2）<br>[[05-monitoring/02-prometheus-scrape-and-rate\|02 定時抓數字與 rate]]（2-1、2-2）<br>[[05-monitoring/03-alert-rules\|03 告警規則]]（3-1、3-2） |
 | [[06-aws/index\|6. AWS 上雲：把課程網站搬上雲]] | [[06-aws/01-project-and-budget\|01 建立專案與預算]]（單元 1）<br>[[06-aws/11-cloudformation\|11 CloudFormation：把整套環境寫成一份檔案]] |
 | [[07-luanti-warmup/index\|7. 考前暖身賽：Luanti 遊戲伺服器維運]] | [[07-luanti-warmup/01-r2-host-setup\|01 R2 主機工程師：開一台會自己上線的遊戲伺服器]]<br>[[07-luanti-warmup/02-attack-defense\|02 攻防紀錄：伺服器被打了 47 次，從手動救到自動恢復]] |
+| [[08-database/index\|8. 資料庫課：自己管一座 PostgreSQL]] | [[08-database/01-setup-transaction-permission\|01 開一座資料庫：交易與權限]]（1-1～3-2）<br>[[08-database/02-index-and-benchmark\|02 用索引加快查詢]]（4-1、4-2）<br>[[08-database/03-backup-and-restore\|03 用備份救回資料表]]（5-1、5-2）<br>[[08-database/04-locks-slow-queries-alerts\|04 找出誰卡住資料庫，自動告警]]（6-1～7-1） |
 
 ## 里程碑
 
@@ -39,6 +40,7 @@ title: ZAVIER 的學習筆記
 | 2026-12-24 | 暖身賽比賽日：兩波共 47 次授權攻擊，中途把主機改成自動恢復，停機恢復時間從 3 分 22 秒縮短到平均 38 秒 |
 | 2026-12-24 | CloudFormation：用一份範本建出 S3、VPC、角色和主機共 13 個資源，練習變更集和漂移偵測，最後 49 秒整套刪掉 |
 | 2026-12-28 | 上線前資安檢查：用 Trivy 掃映像檔、專案和 Dockerfile，把 66 個系統漏洞修到 0，留下三份報告 |
+| 2026-12-28 | 資料庫課：自己管一座 PostgreSQL，用索引把查詢從 381 毫秒降到 0.16 毫秒，刪掉百萬筆資料表再用備份救回來，停機約 35 秒內告警 |
 
 ## 接下來
 

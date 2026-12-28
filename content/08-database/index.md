@@ -4,7 +4,7 @@ date: 2026-12-28
 tags:
   - postgresql
   - 資料庫
-draft: true
+draft: false
 ---
 
 跟著「資料庫維運的主流路線：PostgreSQL」的跟著打影片，用 docker compose 開一座存放網站評論的資料庫，從建表、權限、索引、備份，一路做到資料庫停掉會自己告警。
