@@ -5,7 +5,7 @@ tags:
   - docker
   - trivy
   - 資安
-draft: true
+draft: false
 ---
 
 > 對應影片：上線前資安檢查 Trivy（動作 1～18）

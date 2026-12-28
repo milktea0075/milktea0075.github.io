@@ -138,4 +138,4 @@ docker compose -f compose.cxcxc.yaml down
 
 這裡自己寫的 checker 算是土法煉鋼的監控，正式的做法在 [[05-monitoring/index|5. 監控課]]。
 
-上一篇：[[04-container/04-registry-and-compose|04 推上映像倉庫，改用 compose 管理]]　回到系列：[[04-container/index|4. 容器課]]
+上一篇：[[04-container/04-registry-and-compose|04 推上映像倉庫，改用 compose 管理]]　下一篇：[[04-container/06-trivy-security-scan|06 上線前資安檢查]]　回到系列：[[04-container/index|4. 容器課]]
