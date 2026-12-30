@@ -20,9 +20,10 @@ tags:
 8. [[06-aws/08-cloudwatch-agent-logs|08 CloudWatch Agent：把網站日誌送上雲端]]（單元 8）
 9. [[06-aws/09-incident-investigation|09 事故調查：網站突然連不上，是誰改了什麼]]（單元 9）
 
-延伸：把前面用滑鼠點出來的環境改寫成範本
+延伸：把前面用滑鼠點出來的環境改寫成範本，再讓部落格自己上線
 
 - [[06-aws/11-cloudformation|11 CloudFormation：把整套環境寫成一份檔案]]
+- [[06-aws/12-cicd-pipeline|12 CI/CD：文章推上去，網站自己更新]]
 
 ## 跟前面系列的關係
 

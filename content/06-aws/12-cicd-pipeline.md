@@ -4,7 +4,7 @@ date: 2026-12-30
 tags:
   - aws
   - cicd
-draft: true
+draft: false
 ---
 
 > 對應影片：AWS CI/CD 實戰 單元 2～9

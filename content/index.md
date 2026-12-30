@@ -15,7 +15,7 @@ title: ZAVIER 的學習筆記
 | [[03-handson/index\|3. 手打課：Git 與 CI/CD]] | [[03-handson/01-git-three-areas-and-revert\|01 Git 三個區域與 revert]]（1-1、1-2）<br>[[03-handson/02-git-remote-push-pull\|02 推上 GitHub]]（2-1）<br>[[03-handson/03-github-actions-deploy\|03 Actions 自動部署]]（3-1）<br>[[03-handson/04-read-actions-logs\|04 看懂 Actions 紅叉]]（3-2）<br>[[03-handson/05-add-test-stage\|05 加上 test 站]]（4-1）<br>[[03-handson/06-branch-and-pr\|06 用 branch 和 PR 改文章]]（5-1）<br>[[03-handson/07-leaked-file-recovery\|07 推錯敏感檔的補救]]（5-2）<br>[[03-handson/08-team-repo-pr\|08 小組共用倉庫：各開 branch 發 PR]]（6-1）<br>[[03-handson/09-review-and-merge-conflict\|09 互相審查 PR 與合併衝突]]（6-2） |
 | [[04-container/index\|4. 容器課：從拉取到交付]] | [[04-container/01-images-and-containers\|01 映像檔與容器]]（1-1、1-2）<br>[[04-container/02-logs-exec-volumes\|02 看紀錄、進容器、掛載]]（2-1、2-2）<br>[[04-container/03-dockerfile-and-slim\|03 Dockerfile 與瘦身]]（3-1、3-2）<br>[[04-container/04-registry-and-compose\|04 映像倉庫與 compose]]（4-1、4-2）<br>[[04-container/05-web-service-and-checker\|05 自己寫 Dockerfile 與多服務 compose]]（5-1～5-3）<br>[[04-container/06-trivy-security-scan\|06 上線前資安檢查：用 Trivy 把 66 個漏洞修到 0]] |
 | [[05-monitoring/index\|5. 監控課：用 Prometheus 盯住網站]] | [[05-monitoring/01-nginx-status-and-exporter\|01 狀態頁和 exporter]]（1-1、1-2）<br>[[05-monitoring/02-prometheus-scrape-and-rate\|02 定時抓數字與 rate]]（2-1、2-2）<br>[[05-monitoring/03-alert-rules\|03 告警規則]]（3-1、3-2） |
-| [[06-aws/index\|6. AWS 上雲：把課程網站搬上雲]] | [[06-aws/01-project-and-budget\|01 建立專案與預算]]（單元 1）<br>[[06-aws/11-cloudformation\|11 CloudFormation：把整套環境寫成一份檔案]] |
+| [[06-aws/index\|6. AWS 上雲：把課程網站搬上雲]] | [[06-aws/01-project-and-budget\|01 建立專案與預算]]（單元 1）<br>[[06-aws/11-cloudformation\|11 CloudFormation：把整套環境寫成一份檔案]]<br>[[06-aws/12-cicd-pipeline\|12 CI/CD：文章推上去，網站自己更新]] |
 | [[07-luanti-warmup/index\|7. 考前暖身賽：Luanti 遊戲伺服器維運]] | [[07-luanti-warmup/01-r2-host-setup\|01 R2 主機工程師：開一台會自己上線的遊戲伺服器]]<br>[[07-luanti-warmup/02-attack-defense\|02 攻防紀錄：伺服器被打了 47 次，從手動救到自動恢復]] |
 | [[08-database/index\|8. 資料庫課：自己管一座 PostgreSQL]] | [[08-database/01-setup-transaction-permission\|01 開一座資料庫：交易與權限]]（1-1～3-2）<br>[[08-database/02-index-and-benchmark\|02 用索引加快查詢]]（4-1、4-2）<br>[[08-database/03-backup-and-restore\|03 用備份救回資料表]]（5-1、5-2）<br>[[08-database/04-locks-slow-queries-alerts\|04 找出誰卡住資料庫，自動告警]]（6-1～7-1） |
 
@@ -41,6 +41,7 @@ title: ZAVIER 的學習筆記
 | 2026-12-24 | CloudFormation：用一份範本建出 S3、VPC、角色和主機共 13 個資源，練習變更集和漂移偵測，最後 49 秒整套刪掉 |
 | 2026-12-28 | 上線前資安檢查：用 Trivy 掃映像檔、專案和 Dockerfile，把 66 個系統漏洞修到 0，留下三份報告 |
 | 2026-12-28 | 資料庫課：自己管一座 PostgreSQL，用索引把查詢從 381 毫秒降到 0.16 毫秒，刪掉百萬筆資料表再用備份救回來，停機約 35 秒內告警 |
+| 2026-12-30 | AWS CI/CD：用 CodeCommit、CodeBuild、CodePipeline 和 Amplify 重做一次自動上線，推送後不到 2 分鐘更新，沒寫日期的文章會被擋下 |
 
 ## 接下來
 
