@@ -5,7 +5,7 @@ tags:
   - rds
   - postgresql
   - 監控
-draft: true
+draft: false
 ---
 
 > 對應單元：Amazon RDS 4-1、4-2

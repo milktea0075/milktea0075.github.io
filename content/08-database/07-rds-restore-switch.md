@@ -5,7 +5,7 @@ tags:
   - rds
   - 備份
   - 資料庫
-draft: true
+draft: false
 ---
 
 > 對應單元：Amazon RDS 5-1、5-2

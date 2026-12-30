@@ -5,7 +5,7 @@ tags:
   - rds
   - 監控
   - 資料庫
-draft: true
+draft: false
 ---
 
 > 對應單元：Amazon RDS 6-1～8-1

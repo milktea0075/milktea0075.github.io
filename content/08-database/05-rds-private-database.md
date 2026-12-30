@@ -5,7 +5,7 @@ tags:
   - rds
   - aws
   - 資料庫
-draft: true
+draft: false
 ---
 
 > 對應單元：Amazon RDS 1-1～3-2
