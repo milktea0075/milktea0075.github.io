@@ -87,4 +87,4 @@ groups:
 - 找最耗資源的查詢，要看次數乘上單次時間。
 - 告警要等一下再響，但也要確認它真的會響、恢復後真的會停。
 
-上一篇：[[08-database/03-backup-and-restore|03 用備份救回來]]　回到系列：[[08-database/index|8. 資料庫課]]
+上一篇：[[08-database/03-backup-and-restore|03 用備份救回來]]　下一篇：[[08-database/05-rds-private-database|05 把資料庫搬上 AWS]]　回到系列：[[08-database/index|8. 資料庫課]]
